@@ -85,6 +85,22 @@ Set the charger to **12.6 V for three 4.20 V cells**. The 12.6–13 V ranges quo
 
 No experimental values are implied by the criteria above. Share the nozzle diameter, fan model, mesh/chamber configuration, battery identification, charger settings and test conditions with any measured results so others can reproduce them.
 
+
+## 7. Component photographs
+
+These supplier photos help identify the parts. The BMS and charger board layouts can vary by revision. Use the markings and documentation for your actual boards when wiring.
+
+| Selected fan | Selected battery protection board |
+|:---|:---|
+| ![Black DeepCool XFAN 80 square fan beside its retail box](images/deepcool-xfan-80.jpg) | ![HX-3S-FL25A-A green battery protection board with labeled solder pads](images/hx-3s-fl25a-a.jpg) |
+| **DeepCool XFAN 80.** 80 × 80 × 25 mm. [Photo: Computer Mania][38] | **HX-3S-FL25A-A.** Verify that the supplied revision has cell balancing. [Photo: MakerBazar][39] |
+
+| Selected cell type | Charger candidate |
+|:---|:---|
+| ![Black Sanford flat-top 18650 lithium-ion cell](images/sanford-18650.jpg) | ![Example IP2326 PCB with a USB-C input](images/ip2326-example.jpg) |
+| **Sanford 18650.** The capacity printed on the label remains unverified. [Photo: Daraz Bangladesh listing][40] | **IP2326 example.** The charger is still undecided. [Photo: ArtronShop][41] |
+
+
 [1]: https://www.deepcool.com/products/Cooling/fans/2021/14287.shtml
 [2]: https://famouselectronicsbd.com/products/upgrade-3s-25a-bms-11-1v-12-6v-18650-lithium-battery-protection-circuit-board-with-balanced-683945
 [3]: https://licheeic.com/products/electronic-module/battery-protection/3s-25a-12v-li-ion-18650-lithium-battery-protection-board/
@@ -122,3 +138,8 @@ No experimental values are implied by the criteria above. Share the nozzle diame
 [35]: https://www.daraz.com.bd/products/ip2368-bidirectional-100w-fast-charging-module-type-c-interface-i455105575.html
 [36]: https://datasheet.lcsc.com/datasheet/pdf/752f0c4a0b5b0a79a7f68752c4eac200.pdf?productCode=C5372184#page=17
 [37]: https://manuals.plus/ae/1005009218974593
+
+[38]: https://computermania.co.za/products/deepcool-xfan-80mm-case-fan-black
+[39]: https://makerbazar.in/products/12-6v-bms-3s-25a-18650-lithium-battery-protection-board
+[40]: https://www.daraz.com.bd/products/sanford-18650-7000mah-37v-flat-top-rechargeable-battery-i322902554.html
+[41]: https://www.artronshop.co.th/product/732/
